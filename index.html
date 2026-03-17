@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TYPE OR DIE</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="ui">
+        <div id="score-board">SCORE: <span id="score">0</span></div>
+    </div>
+    <div id="game-over" class="hidden">
+        <h1>GAME OVER</h1>
+        <p>The words reached the ground.</p>
+        <button onclick="resetGame()">RETRY</button>
+    </div>
+    <canvas id="gameCanvas"></canvas>
+    <script src="game.js"></script>
+</body>
+</html>
